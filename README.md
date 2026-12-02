@@ -96,19 +96,18 @@
 
 ---
 
-## 📊 GitHub Statistics
+
+<h2 align="center">✦ GITHUB STATISTICS ✦</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashasgs514-source&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yashasgs514-source&show_icons=true&bg_color=0d1117&title_color=FFD700&icon_color=FFD700&text_color=FFFFFF&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashasgs514-source&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=yashasgs514-source&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashasgs514-source&layout=compact&bg_color=0d1117&title_color=FFD700&text_color=FFFFFF&hide_border=true"/>
 
 </div>
+
+---
 
 ---
 
