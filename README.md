@@ -2,7 +2,9 @@
 <!-- =========================================
      YASHAS GS | PREMIUM DARK GITHUB PROFILE
 ========================================== -->
-
+<div align="center">
+  <img src="./github-banner-gold.png" width="100%">
+</div>
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:4B0082,100:8A2BE2&height=220&section=header&text=YASHAS%20GS&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20Tech%20Explorer&descAlignY=58&descSize=18" width="100%"/>
