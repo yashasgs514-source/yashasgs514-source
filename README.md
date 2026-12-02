@@ -44,6 +44,14 @@
 
 ---
 
+<h2 align="center">✦ TECH STACK ✦</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,flask,git,github,vscode"/>
+</p>
+
+---
+
 
 ---
 
