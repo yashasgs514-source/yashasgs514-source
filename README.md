@@ -23,16 +23,27 @@
 
 ---
 
-## 👨‍💻 About Me
 
-Hello! I'm **Yashas GS**, an aspiring Python Developer passionate about programming, technology and innovation.
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
-- 🐍 Learning and building projects with Python.
-- 💻 Interested in Full Stack Web Development.
-- 🤖 Exploring Artificial Intelligence and automation.
-- 🚀 Building practical projects to improve my skills.
-- 📚 Always learning new technologies.
-- 🎯 My goal is to become a skilled software developer.
+<p align="center">
+  <b>Hey, I'm Yashas GS!</b>
+  <br/>
+  Python Developer | Technology Enthusiast
+</p>
+
+<p align="center">
+  Building ideas into meaningful digital experiences.
+</p>
+
+- 🐍 Python Developer
+- 💻 Interested in Full Stack Development
+- 🤖 Exploring Artificial Intelligence
+- 🚀 Building creative projects
+- 📚 Learning and growing every day
+
+---
+
 
 ---
 
@@ -128,3 +139,4 @@ Hello! I'm **Yashas GS**, an aspiring Python Developer passionate about programm
 **"Code. Learn. Build. Repeat."**
 
 </div>
+
